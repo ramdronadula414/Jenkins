@@ -11,8 +11,8 @@ pipeline {
         echo 'Testing....'
       }
     }
-    stage("Deploy"){
-      stpes{
+    stage('Deploy'){
+      steps{
         echo "Deploying...."
       }
     }
